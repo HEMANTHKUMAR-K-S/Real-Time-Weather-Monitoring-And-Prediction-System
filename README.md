@@ -221,7 +221,3 @@ The backend runs three background threads:
 - Chart.js + react-chartjs-2
 - Socket.IO Client
 - Axios
-
-## License
-
-MIT License
